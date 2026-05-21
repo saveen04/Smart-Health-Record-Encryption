@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+cryptography
+python-multipart
+pandas
+numpy
+PyJWT
